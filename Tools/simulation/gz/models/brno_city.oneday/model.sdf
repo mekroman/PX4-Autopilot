@@ -1,0 +1,481 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="brno_city">
+    <static>true</static>
+    <pose>0 0 0 0 0 0</pose>
+    <link name="link">
+
+      <visual name="part_0">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_143/Vodorovne_strechy_143.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_1">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_143/Zakladova_deska_143.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_2">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_143/Terrain_143.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_3">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_143/Sikme_strechy_143.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_4">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_143/Svisle_steny_143.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_5">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_165/Terrain_165.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_6">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_165/Zakladova_deska_165.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_7">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_165/Vodorovne_strechy_165.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_8">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_165/Sikme_strechy_165.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_9">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_165/Svisle_steny_165.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_10">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_164/Svisle_steny_164.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_11">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_164/Sikme_strechy_164.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_12">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_164/Terrain_164.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_13">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_164/Zakladova_deska_164.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_14">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_164/Vodorovne_strechy_164.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_15">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_122/Terrain_122.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_16">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_122/Vodorovne_strechy_122.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_17">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_122/Svisle_steny_122.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_18">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_122/Sikme_strechy_122.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_19">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_122/Zakladova_deska_122.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_20">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_121/Vodorovne_strechy_121.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_21">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_121/Zakladova_deska_121.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_22">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_121/Terrain_121.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_23">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_121/Sikme_strechy_121.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_24">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_121/Svisle_steny_121.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_25">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_142/Svisle_steny_142.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_26">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_142/Vodorovne_strechy_142.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_27">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_142/Terrain_142.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_28">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_142/Zakladova_deska_142.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <visual name="part_29">
+        <geometry>
+          <mesh>
+            <uri>model://brno_city/Grid_Cell_142/Sikme_strechy_142.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        
+          <material>
+            <ambient>0.4 0.4 0.4 1</ambient>
+            <diffuse>0.4 0.4 0.4 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular> </material>
+    
+      </visual>
+
+      <collision name="ground_collision">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>10000 10000</size>
+          </plane>
+        </geometry>
+      </collision>
+      
+      <visual name="ground_visual">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>10000 10000</size>
+          </plane>
+        </geometry>
+        <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
